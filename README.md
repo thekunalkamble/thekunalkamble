@@ -6,16 +6,16 @@ A Business Operations Analyst transitioning into the world of Data Analytics, dr
 My journey into data analytics is fueled by a passion for uncovering patterns, solving real-world business problems, and optimizing processes through analytical thinking. Through hands-on projects and continuous learning, I have developed skills in SQL, Python, Power BI, Excel, and Data Visualization to bridge the gap between operations and analytics.
 
 **I am particularly interested in**:
-- 📊 Data Analysis & Visualization – Turning complex datasets into meaningful stories
-- 📈 Business Intelligence – Driving smarter decisions with dashboards and reports
-- 🔍 Process Optimization – Identifying inefficiencies and improving workflows
-- 🤖 Automation & Reporting – Streamlining repetitive tasks for better productivity
-- 🌍 Real-world Problem Solving – Applying analytics to practical business challenges
+- 📊 **Data Analysis & Visualization** – Turning complex datasets into meaningful stories
+- 📈 **Business Intelligence** – Driving smarter decisions with dashboards and reports
+- 🔍 **Process Optimization** – Identifying inefficiencies and improving workflows
+- 🤖 **Automation & Reporting** – Streamlining repetitive tasks for better productivity
+- 🌍 **Real-world Problem Solving** – Applying analytics to practical business challenges
 
 **Tech Stack:**
-- Languages: SQL, Python.
-- Visualization: Power BI, Excel
-- Databases: MySQL, PostgreSQL
+- **Languages:** SQL, Python.
+- **Visualization:** Power BI, Excel
+- **Databases:** MySQL, PostgreSQL
 
 **Current Focus:**
 - Strengthening Data Analytics & Business Intelligence skills
